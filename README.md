@@ -302,15 +302,15 @@ I'm always happy to connect with other developers, exchange ideas, and learn fro
 
 <div align="center">
 
-<a href="https://github.com/Ashish-Saxena09">
+<a href="https://github.com/Ashish-Saxena09" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="mailto:saxenaashish5409@gmail.com">
+<a href="mailto:saxenaashish5409@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
-<a href="https://www.linkedin.com/in/ashish-saxena-852006454/">
+<a href="https://www.linkedin.com/in/ashish-saxena-852006454/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
