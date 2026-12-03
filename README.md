@@ -295,6 +295,7 @@ Here are a few projects I've built while learning and practising development.
 
 <!-- ==================== CONNECT ==================== -->
 
+
 ## 🤝 Let's Connect
 
 I'm always happy to connect with other developers, exchange ideas, and learn from people building interesting things.
@@ -309,18 +310,10 @@ I'm always happy to connect with other developers, exchange ideas, and learn fro
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
-<!-- Add your LinkedIn profile link here when your profile is ready. -->
+<a href="https://www.linkedin.com/in/ashish-saxena-852006454/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 </div>
-
-<br/><br/>
-
-<!-- ==================== FOOTER ==================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%" alt="Footer banner" />
-
-### *Still learning. Still building. Getting better with every project.* 💙
 
 </div>
