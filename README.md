@@ -310,7 +310,7 @@ I'm always happy to connect with other developers, exchange ideas, and learn fro
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
-<a href="https://www.linkedin.com/in/ashish-saxena-65b385454>
+<a href="https://www.linkedin.com/in/ashish-saxena-65b385454">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
